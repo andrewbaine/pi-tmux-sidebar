@@ -1,0 +1,10 @@
+{
+  "name": "pi-tmux-sidebar",
+  "version": "0.1.0",
+  "description": "Show pi agent status in a tmux sidebar and status line",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extension/index.ts"]
+  }
+}
